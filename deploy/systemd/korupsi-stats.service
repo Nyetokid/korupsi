@@ -15,7 +15,9 @@ Environment=HOST=127.0.0.1
 Environment=DB_PATH=/var/lib/korupsi-stats/stats.db
 # The GeoIP file, put there by hand and replaced monthly (docs/deploy.md).
 Environment=GEO_DB=/opt/korupsi-stats/geo/city.mmdb
-ExecStart=/usr/bin/node /opt/korupsi-stats/current/index.mjs
+# Node from nodejs.org, unpacked under /opt; /opt/node-v26 points at the
+# current 26.x release. The distribution's nodejs package is not used.
+ExecStart=/opt/node-v26/bin/node /opt/korupsi-stats/current/index.mjs
 Restart=on-failure
 RestartSec=3
 

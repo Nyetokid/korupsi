@@ -12,7 +12,7 @@
 set -euo pipefail
 
 HEALTH_URL=${KORUPSI_HEALTH_URL:-http://127.0.0.1:8787/api/health}
-NODE=${KORUPSI_NODE:-/usr/bin/node}
+NODE=${KORUPSI_NODE:-/opt/node-v26/bin/node}
 KEEP=5
 
 die() {
