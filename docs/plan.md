@@ -5,7 +5,7 @@ waiting. There is no other todo file, issue board or spec. Design reasons live i
 `docs/design/game-design.md`, server details in `docs/deploy.md`; this file only tracks
 work and points at them.
 
-Last updated: 2026-11-19 · Last tagged release: `v0.9.0`. What is live is the latest
+Last updated: 2026-11-29 · Last tagged release: `v0.9.1`. What is live is the latest
 published release that deployed: check `gh run list --workflow deploy.yml`, not this line.
 
 ## Rules for whoever updates this file
@@ -53,15 +53,14 @@ Status: `[ ]` to do · `[~]` in progress (name the branch or PR) · `[x]` done �
 
 ## Done
 
-- [x] **v0.9.0** — released and deployed 2026-11-19 (release run 44459600557, deploy run
-  44459870252): live as `0.9.0+a51179d`, `/api/health` 404, `/panel/` 401. A live browser
-  check confirmed that a saved v0.8.0 Kelurahan record opens Kecamatan. No manual server
-  changes.
-  - [x] **P3 — Floor 02, Kecamatan.** Promotion, unlocks from existing records, floor
-    selection and separate statistics (#57, #58).
-  - [x] **P7 — Give Kecamatan its own feel.** The maintainer approved the lift opening
-    and art (#59, #60), then approved the full atrium, archive and pengesahan route
-    (#61) for release on 2026-11-19.
+- [x] **v0.9.1** — released and deployed 2026-11-29 (release run 46227335527, deploy run
+  46227475495): live as `0.9.1+f2609da`, `/api/health` 404, `/panel/` 401. Maintenance
+  only, nothing changed for players: built with Node 26 LTS (#63), and the collector unit
+  and the deploy's Node check use Node from `/opt/node-v26` (#64). The server's unit was
+  replaced by hand to match #64 before the release.
+- [x] **v0.9.0** — 2026-11-19: floor 02, the Kecamatan, with promotion, unlocks from
+  existing records, floor selection and separate statistics (P3, #57, #58) and its own
+  lift, atrium, archive and pengesahan route (P7, #59 to #61).
 - [x] **v0.8.0** — 2026-11-16: Kelurahan eased at three spots and a dash hint added
   (P2, #54, accepted in hands-on play on 2026-11-19); runs report when hidden and count
   finishes after returning separately (T9, #55).
