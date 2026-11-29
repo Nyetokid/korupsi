@@ -127,7 +127,9 @@ The build stamps its identity into telemetry, and its version into the ready scr
 | Local build or dev server | `0.0.0-dev` | `0.0.0-dev` |
 
 `package.json` declares the Node versions it supports in `engines` (22.13 or newer, for
-`node:sqlite`); CI builds with the version in `.nvmrc`.
+`node:sqlite`); CI builds with the version in `.nvmrc`. On the server the collector runs on
+Node from nodejs.org at `/opt/node-v26/bin/node`, the path the unit and
+`deploy/remote.sh` use (`KORUPSI_NODE` overrides it for the deploy check).
 
 ## What a deploy does
 

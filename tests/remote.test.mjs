@@ -55,7 +55,7 @@ printf '{"ok":true,"release":"%s","uptime":1}' "$rel"`,
   if (MV === 'gmv') shim('mv', 'exec gmv "$@"');
   // What `systemctl cat` prints once the unit runs the code through "current".
   const unit = join(dir, 'unit');
-  writeFileSync(unit, `ExecStart=/usr/bin/node ${collector}/current/index.mjs\n`);
+  writeFileSync(unit, `ExecStart=/opt/node-v26/bin/node ${collector}/current/index.mjs\n`);
   shim('systemctl', `cat "${unit}"`);
 
   const release = (name, { collectorRelease = name, siteFile = true } = {}) => {
@@ -218,7 +218,7 @@ test('bad input and an old Node are refused before anything moves', { skip }, ()
     assert.match(result.stderr, /needs Node 22\.13/);
 
     // The old unit still runs the code from the collector root itself.
-    writeFileSync(join(s.dir, 'unit'), `ExecStart=/usr/bin/node ${s.collector}/index.mjs\n`);
+    writeFileSync(join(s.dir, 'unit'), `ExecStart=/opt/node-v26/bin/node ${s.collector}/index.mjs\n`);
     assert.match(s.activate('20261110000000-abcdef1').stderr, /one-time migration/);
 
     assert.equal(s.link(s.site, 'current'), null);
