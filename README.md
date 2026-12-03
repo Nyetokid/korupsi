@@ -5,7 +5,7 @@ the audit team already in the lobby.
 
 **[Play it at korupsi.web.id →](https://korupsi.web.id)**
 
-[![CI](https://github.com/XNyetok/korupsi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/XNyetok/korupsi/actions/workflows/ci.yml)
+[![CI](https://github.com/Nyetokid/korupsi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Nyetokid/korupsi/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-E3B04B)](LICENSE)
 
 | Gameplay | Result |
