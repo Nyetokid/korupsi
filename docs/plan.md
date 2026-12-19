@@ -104,7 +104,7 @@ Status: `[ ]` to do · `[~]` in progress (name the last commit) · `[x]` done ·
   `docs/design/game-design.md`, Decisions.
 - **H1 — Harden the server.** The maintainer decided (2026-11-10): no changes to SSH or
   the server beyond what Korupsi's own deploy needs.
-- **release-please (R1).** The Nyetokid organisation forbids Actions from opening pull
+- **release-please (R1).** The GitHub organisation forbids Actions from opening pull
   requests, so its release PR had to be opened by hand. D5 tags by hand instead, like
   Havus.
 - **Deploy on every push to `main` (D4).** For an open source project, a push or a
