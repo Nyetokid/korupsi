@@ -8,7 +8,7 @@
  * switch, which players do not download to play.
  *
  * Raising a budget is fine when it is a decision: change the number here, and
- * say why in the pull request. The budget went from 18 KB to 30 KB when the
+ * say why in the commit message. The budget went from 18 KB to 30 KB when the
  * game became a pixel-art platformer: the art is drawn in code, so the tower,
  * the sprites and the fonts are all JavaScript. It went to 32 KB, 28 KB of
  * it JavaScript, for the telemetry asked for in November 2026 (T2 to T6 in
