@@ -5,14 +5,14 @@ waiting. There is no other todo file, issue board or spec. Design reasons live i
 `docs/design/game-design.md`, server details in `docs/deploy.md`; this file only tracks
 work and points at them.
 
-Last updated: 2026-12-03 · Last tagged release: `v0.9.1`. What is live is the latest
+Last updated: 2026-12-19 · Last tagged release: `v0.9.1`. What is live is the latest
 published release that deployed: check `gh run list --workflow deploy.yml`, not this line.
 
 ## Rules for whoever updates this file
 
-1. **Read it before starting, update it in the same PR as the work.** A PR that finishes
-   or starts an item changes its line here. Work outside a PR (server, GitHub settings)
-   gets its line updated in the next commit, with the date.
+1. **Read it before starting, update it in the same commit as the work.** A commit that
+   finishes or starts an item changes its line here. Work outside the repository (server,
+   GitHub settings) gets its line updated in the next commit, with the date.
 2. **Done means evidence.** Tick `[x]` only with a PR number, a commit, or a dated note of
    what was checked. No evidence, no tick.
 3. **The code wins.** If this file and the repository disagree, the repository is right:
@@ -27,7 +27,7 @@ published release that deployed: check `gh run list --workflow deploy.yml`, not 
    release.
 7. **Order is urgency.** Within a section, the first open item is the next one to do.
 
-Status: `[ ]` to do · `[~]` in progress (name the branch or PR) · `[x]` done · `[!]` blocked
+Status: `[ ]` to do · `[~]` in progress (name the last commit) · `[x]` done · `[!]` blocked
 (say on what)
 
 ## Now
@@ -53,6 +53,10 @@ Status: `[ ]` to do · `[~]` in progress (name the branch or PR) · `[x]` done �
 
 ## Done
 
+- [x] **Workflow** — 2026-12-19: the maintainer pushes straight to `main` (`bbb1f01`). Two
+  rulesets replace the classic branch protection: pull requests from others still need the
+  four checks, no longer up to date with `main`, and nobody can force-push, delete or
+  merge-commit `main`. The dev-tools group update (#66) was merged once its checks passed.
 - [x] **v0.9.1** — released and deployed 2026-11-29 (release run 46227335527, deploy run
   46227475495): live as `0.9.1+f2609da`, `/api/health` 404, `/panel/` 401. Maintenance
   only, nothing changed for players: built with Node 26 LTS (#63), and the collector unit
@@ -103,8 +107,8 @@ Status: `[ ]` to do · `[~]` in progress (name the branch or PR) · `[x]` done �
 - **release-please (R1).** The Nyetokid organisation forbids Actions from opening pull
   requests, so its release PR had to be opened by hand. D5 tags by hand instead, like
   Havus.
-- **Deploy on every push to `main` (D4).** For an open source project, a merged pull
-  request should not go live by itself; D5 makes shipping a deliberate step.
+- **Deploy on every push to `main` (D4).** For an open source project, a push or a
+  merged pull request should not go live by itself; D5 makes shipping a deliberate step.
 
 - **PWA / offline play.** It served stale builds and cached the private panel; removed in
   #2. Reasoning in `docs/design/game-design.md`, Decisions.
