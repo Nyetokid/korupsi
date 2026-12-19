@@ -1,6 +1,6 @@
 [Unit]
 Description=Korupsi telemetry collector
-Documentation=https://github.com/XNyetok/korupsi
+Documentation=https://github.com/Nyetokid/korupsi
 After=network.target
 
 [Service]

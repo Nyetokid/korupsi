@@ -5,7 +5,7 @@ waiting. There is no other todo file, issue board or spec. Design reasons live i
 `docs/design/game-design.md`, server details in `docs/deploy.md`; this file only tracks
 work and points at them.
 
-Last updated: 2026-11-29 · Last tagged release: `v0.9.1`. What is live is the latest
+Last updated: 2026-12-03 · Last tagged release: `v0.9.1`. What is live is the latest
 published release that deployed: check `gh run list --workflow deploy.yml`, not this line.
 
 ## Rules for whoever updates this file
@@ -100,7 +100,7 @@ Status: `[ ]` to do · `[~]` in progress (name the branch or PR) · `[x]` done �
   `docs/design/game-design.md`, Decisions.
 - **H1 — Harden the server.** The maintainer decided (2026-11-10): no changes to SSH or
   the server beyond what Korupsi's own deploy needs.
-- **release-please (R1).** The XNyetok organisation forbids Actions from opening pull
+- **release-please (R1).** The Nyetokid organisation forbids Actions from opening pull
   requests, so its release PR had to be opened by hand. D5 tags by hand instead, like
   Havus.
 - **Deploy on every push to `main` (D4).** For an open source project, a merged pull
